@@ -1,5 +1,5 @@
 ---
-title: X86体系架构（一）
+title: Linux中断管理（一）
 toc: true
 indent: true
 top: false
@@ -13,18 +13,18 @@ bottom_meta: false
 sidebar:
   - toc
 tags:
-  - X86体系架构
-categories: 编程语言
+  - Linux Kernel 7.1.0
+categories: Linux
 updated: ''
-img: /medias/featureimages/8.webp
-date: 2026-09-22 10:32:38
+img: /medias/featureimages/23.webp
+date: 2026-12-01 17:31:05
 keywords:
-summary: X86体系架构简介
+summary: 基础知识
 ---
-# 处理器架构
-## X86体系架构
-### X86体系架构（一）
-#### 1.引言
+# Linux内核
+## Linux中断管理
+### Linux中断管理（一）
+#### 基础知识
 **①引言**
 >**概述**：
 {%list%}
@@ -39,7 +39,7 @@ summary: X86体系架构简介
 {%wrong%}
 
 {%endwrong%}
-**①引言**
+**②**
 >**概述**：
 {%list%}
 
@@ -53,7 +53,35 @@ summary: X86体系架构简介
 {%wrong%}
 
 {%endwrong%}
-**①引言**
+**③**
+>**概述**：
+{%list%}
+
+{%endlist%}
+{%right%}
+
+{%endright%}
+{%warning%}
+
+{%endwarning%}
+{%wrong%}
+
+{%endwrong%}
+**④**
+>**概述**：
+{%list%}
+
+{%endlist%}
+{%right%}
+
+{%endright%}
+{%warning%}
+
+{%endwarning%}
+{%wrong%}
+
+{%endwrong%}
+**⑤**
 >**概述**：
 {%list%}
 
